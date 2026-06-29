@@ -1,0 +1,31 @@
+/* Add any custom CSS here */
+
+body,
+html {
+    font-family: "Inter", sans-serif !important;
+    letter-spacing: 0.025em;
+}
+
+/* Ensure headings inherit the font */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: inherit !important;
+}
+
+/* Fix button colors when they are anchor tags */
+a.btn-primary,
+a.btn-secondary,
+a.btn-success,
+a.btn-danger,
+a.btn-info,
+a.btn-dark {
+    color: #ffffff !important;
+}
+a.btn-warning,
+a.btn-light {
+    color: #212529 !important;
+}
